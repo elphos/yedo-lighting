@@ -148,6 +148,7 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-seri
         <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
           <button class="btn btn-primary" onclick="saveToGitHub()" style="font-size:15px;padding:12px 32px;">🚀 GitHub에 저장 (자동 반영)</button>
           <button class="btn btn-secondary" onclick="convertImageUrls()" style="font-size:14px;padding:12px 24px;">🖼️ 이미지 URL 일괄 변환 (→ elphos.cafe24.com)</button>
+          <button class="btn btn-secondary" onclick="convertOwnerUrls()" style="font-size:14px;padding:12px 24px;">🔁 이미지 주소 변환 (nul0001111-boop → elphos)</button>
           <span id="save-status" style="font-size:13px;color:var(--text-dim);"></span>
         </div>
         <p style="font-size:11px;color:var(--text-faint);margin-top:10px;">* yedo-data.json 파일이 GitHub에 자동 업로드됩니다. git push 불필요!</p>
@@ -729,7 +730,7 @@ function updateCatSelection(){
   document.getElementById('edit-category').value = checked.join(',');
 }
 
-const GH_OWNER = 'nul0001111-boop';
+const GH_OWNER = 'elphos';
 const GH_REPO  = 'yedo-lighting';
 const GH_FILE  = 'yedo-data.json';
 const GH_BRANCH= 'main';
@@ -750,6 +751,24 @@ function loadGHTokenStatus(){
   const st = document.getElementById('gh-token-status');
   if(t){ st.textContent='✅ 토큰 설정됨'; st.style.color='var(--teal)'; }
   else { st.textContent='⚠️ 토큰 없음 — 아래에 입력하세요'; st.style.color='#e67e22'; }
+}
+
+function convertOwnerUrls(){
+  if(!confirm('저장된 모든 이미지 주소의\nnul0001111-boop → elphos\n로 변환할까요?\n변환 후 GitHub에 저장 버튼을 눌러주세요!')) return;
+  let count = 0;
+  const walk = v => {
+    if(typeof v === 'string'){
+      if(v.indexOf('nul0001111-boop') !== -1){ count++; return v.split('nul0001111-boop').join('elphos'); }
+      return v;
+    }
+    if(Array.isArray(v)) return v.map(walk);
+    if(v && typeof v === 'object'){ const o = {}; Object.keys(v).forEach(k => { o[k] = walk(v[k]); }); return o; }
+    return v;
+  };
+  Object.keys(_store).forEach(k => { if(k !== 'yedo_gh_token') _store[k] = walk(_store[k]); });
+  toast(`✅ ${count}개 주소 변환 완료! GitHub에 저장 버튼을 눌러주세요.`);
+  try{ renderProductList(); }catch(e){}
+  try{ renderGalleryList(); }catch(e){}
 }
 
 function convertImageUrls(){
