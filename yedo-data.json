@@ -57,7 +57,7 @@
       "short_desc": "색상 : WHITE",
       "description": "",
       "specs": "정격 전력: LED 15W / LED 10W / LED 6W\n색상: WHITE\n전체 사이즈: 176XH24 / 132XH24 / 112XH22\n설치 방식: DOWN LIGHT\n정격 전압: 220V / 60HZ\n타공 사이즈: ∅150mm / ∅100mm /  ∅80mm\n색온도: 6500K / 4000K / 3000K",
-      "badge": "",
+      "badge": "NEW",
       "visible": true,
       "subcat_only": false,
       "featured": true,
@@ -92,7 +92,7 @@
       "short_desc": "색상 : WHITE, BLACK",
       "description": "",
       "specs": "정격 전력: LED 30W / 24W / 15W / 8W\n색상: WHITE / BLACK\n전체 사이즈: 1200/900/600/300 X 22 X H38\n설치 방식: RAIL\n정격 전압: 220V / 60HZ\n색온도: 6500K / 4000K",
-      "badge": "",
+      "badge": "NEW",
       "visible": true,
       "subcat_only": false,
       "featured": true,
@@ -11670,7 +11670,7 @@
       "time": 1776651403581
     }
   ],
-  "yedo_saved_at": 1796086137615,
+  "yedo_saved_at": 1796087906905,
   "yedo_subcats_LED 매입등": [],
   "yedo_main_new": [
     "S매입등 디밍형 LED",
