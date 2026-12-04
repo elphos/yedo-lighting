@@ -2946,17 +2946,25 @@
     {
       "name": "KC. 레일 1M  + 전원&마감",
       "category": "레일 및 부품",
-      "subcategory": "",
+      "categories": [
+        "레일 및 부품"
+      ],
+      "subcategory": "KC. 레일",
+      "subsubcategory": "",
       "image": "https://elphos.cafe24.com/web/product/medium/202412/08ace728fdb93fde0dda7ce609eb6e24.jpg",
       "images": [],
       "detail_images": [
         "https://elphos.cafe24.com/web/upload/NNEditor/20230731/ECA084EBA788EC9DBCECB2B4ED9895EBA088EC9DBC-EC9888EB8F84EC8381EC84B83.jpg",
         "https://gi.esmplus.com/elphos1/yd/main/sangse/00-gong-ji/bottom-00.jpg"
       ],
+      "short_desc": "",
       "description": "",
       "specs": "색상: WHITE / BLACK\n전체 사이즈: (1M) 33X17.5\n설치 방식: RAIL",
       "badge": "",
-      "visible": false,
+      "visible": true,
+      "subcat_only": false,
+      "featured": false,
+      "isnew": false,
       "related_products": []
     },
     {
@@ -11634,6 +11642,30 @@
       "featured": false,
       "isnew": false,
       "related_products": []
+    },
+    {
+      "name": "레이스웨이 레일하단 커버",
+      "category": "레일 및 부품",
+      "categories": [
+        "레일 및 부품"
+      ],
+      "subcategory": "KC. 레이스웨이 레일",
+      "subsubcategory": "",
+      "image": "https://elphos.cafe24.com/web/product/medium/202412/bd4a3b72eae8dd42bf5fbd6dd0f698e1.jpg",
+      "images": [],
+      "detail_images": [
+        "https://github.com/elphos/yedo-image2/blob/main/%EB%A0%88%EC%9D%B4%EC%8A%A4%EC%9B%A8%EC%9D%B4%ED%95%98%EB%8B%A8%EC%BB%A4%EB%B2%84-01.jpg?raw=true",
+        "https://gi.esmplus.com/elphos1/yd/main/sangse/00-gong-ji/bottom-00.jpg"
+      ],
+      "short_desc": "색상 : WHITE / BLACK",
+      "description": "",
+      "specs": "색상 : WHITE / BLACK",
+      "badge": "",
+      "visible": true,
+      "subcat_only": true,
+      "featured": false,
+      "isnew": false,
+      "related_products": []
     }
   ],
   "yedo_subcats_M시리즈": [
@@ -11670,7 +11702,7 @@
       "time": 1776651403581
     }
   ],
-  "yedo_saved_at": 1796087906905,
+  "yedo_saved_at": 1796349114115,
   "yedo_subcats_LED 매입등": [],
   "yedo_main_new": [
     "S매입등 디밍형 LED",
