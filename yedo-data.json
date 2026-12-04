@@ -654,6 +654,30 @@
       "related_products": []
     },
     {
+      "name": "KC. 레일 1M  + 전원&마감",
+      "category": "레일 및 부품",
+      "categories": [
+        "레일 및 부품"
+      ],
+      "subcategory": "KC. 레일",
+      "subsubcategory": "",
+      "image": "https://elphos.cafe24.com/web/product/medium/202412/08ace728fdb93fde0dda7ce609eb6e24.jpg",
+      "images": [],
+      "detail_images": [
+        "https://elphos.cafe24.com/web/upload/NNEditor/20230731/ECA084EBA788EC9DBCECB2B4ED9895EBA088EC9DBC-EC9888EB8F84EC8381EC84B83.jpg",
+        "https://gi.esmplus.com/elphos1/yd/main/sangse/00-gong-ji/bottom-00.jpg"
+      ],
+      "short_desc": "",
+      "description": "",
+      "specs": "색상: WHITE / BLACK\n전체 사이즈: (1M) 33X17.5\n설치 방식: RAIL",
+      "badge": "",
+      "visible": true,
+      "subcat_only": false,
+      "featured": false,
+      "isnew": false,
+      "related_products": []
+    },
+    {
       "name": "KC. 전원&마감",
       "category": "레일 및 부품",
       "categories": [
@@ -2938,30 +2962,6 @@
       "specs": "정격 전력: LED 8W\n색상: WHITE\n전체 사이즈: 300X35XH30\n설치 방식: DOWN LIGHT\n정격 전압: 220V / 60HZ\n타공 사이즈: 28X294\n색온도: 5700K / 4000K / 3000K",
       "badge": "",
       "visible": false,
-      "subcat_only": false,
-      "featured": false,
-      "isnew": false,
-      "related_products": []
-    },
-    {
-      "name": "KC. 레일 1M  + 전원&마감",
-      "category": "레일 및 부품",
-      "categories": [
-        "레일 및 부품"
-      ],
-      "subcategory": "KC. 레일",
-      "subsubcategory": "",
-      "image": "https://elphos.cafe24.com/web/product/medium/202412/08ace728fdb93fde0dda7ce609eb6e24.jpg",
-      "images": [],
-      "detail_images": [
-        "https://elphos.cafe24.com/web/upload/NNEditor/20230731/ECA084EBA788EC9DBCECB2B4ED9895EBA088EC9DBC-EC9888EB8F84EC8381EC84B83.jpg",
-        "https://gi.esmplus.com/elphos1/yd/main/sangse/00-gong-ji/bottom-00.jpg"
-      ],
-      "short_desc": "",
-      "description": "",
-      "specs": "색상: WHITE / BLACK\n전체 사이즈: (1M) 33X17.5\n설치 방식: RAIL",
-      "badge": "",
-      "visible": true,
       "subcat_only": false,
       "featured": false,
       "isnew": false,
@@ -11702,7 +11702,7 @@
       "time": 1776651403581
     }
   ],
-  "yedo_saved_at": 1796349114115,
+  "yedo_saved_at": 1796349643289,
   "yedo_subcats_LED 매입등": [],
   "yedo_main_new": [
     "S매입등 디밍형 LED",
